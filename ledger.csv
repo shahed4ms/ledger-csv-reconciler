@@ -1,0 +1,4 @@
+transaction_id,amount
+T100,10.00
+T200,25.00
+T300,-5.00
